@@ -1,96 +1,30 @@
-<div align="center">
+![Araz Shahkarami — Geospatial AI and Python backend engineering](assets/profile-banner.svg)
 
 # Araz Shahkarami
 
-**Senior Backend Engineer · Geospatial Systems & AI**
+**Geospatial AI & Python Backend Engineer**
 
-I build Python backends that understand *where* things are, and AI interfaces that let people ask about them in plain language.
+I build Python systems that turn spatial data into maps, and GeoAI tools that show how they got their answers. My work spans PostgreSQL/PostGIS, QGIS plugins, spatial APIs, and reproducible case studies.
 
-Urmia, Iran · open to relocation and remote work
+[Website](https://araz.me/) · [Résumé](https://cv.araz.me/) · [LinkedIn](https://www.linkedin.com/in/araz-shahkarami/) · [فارسی](README.fa.md)
 
-[![Website](https://img.shields.io/badge/araz.me-0B6B56?style=flat-square&logo=googlechrome&logoColor=white)](https://araz.me)
-[![Blog](https://img.shields.io/badge/blog.araz.me-1F2937?style=flat-square&logo=rss&logoColor=white)](https://blog.araz.me)
-[![Slides](https://img.shields.io/badge/slides.araz.me-3656C4?style=flat-square)](https://slides.araz.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/araz-shahkarami)
-[![Email](https://img.shields.io/badge/mail%40araz.me-C13A30?style=flat-square)](mailto:mail@araz.me)
-[![OSGeo Advocate](https://img.shields.io/badge/OSGeo-Advocate-4CB05B?style=flat-square&logo=osgeo&logoColor=white)](https://wiki.osgeo.org/wiki/OSGeo_Advocate#Araz_ShahKarami)
+## Start here
 
-</div>
+### 1. Try S3Geo
+[Smart Spatial System](https://github.com/arazshah/smart_spatial_system) turns a spatial question into a validated plan, runs it through plugins, and returns map-ready results with an execution trace. Try the [rule-based Vienna demo](https://github.com/arazshah/smart_spatial_system/blob/main/examples/s3geo_accessibility_demo.py) without a server or model key, or try the [experimental QGIS plugin](https://github.com/arazshah/smart_spatial_system/releases/tag/qgis-plugin-v0.2.0).
 
----
+### 2. Reproduce the Lake Urmia study
+[Lake Urmia, 2018–2025](https://github.com/arazshah/smart-spatial-urmia-lake-shrinkage) uses Sentinel-2 to compare open water and salt crust at 20 m. The reference pipeline and independent cross-check are complete; the live LLM comparison is not. [See the classification maps](https://github.com/arazshah/smart-spatial-urmia-lake-shrinkage/blob/claude/urmia-case-study/paper/figures/fig2_class_maps.png).
 
-### About
+### 3. Explore PostGIS.ir
+[PostGIS.ir](https://postgis.ir/) is a hosted spatial database and WebGIS workspace. Create a PostGIS database, bring in a layer, and open it on a map or connect it to QGIS. [Repository](https://github.com/arazshah/postgis) · [Persian guides](https://postgis.ir/help/)
 
-I have spent more than 12 years building software where maps, data and backend services meet: spatial databases, risk-assessment and claims platforms, Sensor Web systems, and, more recently, natural-language-to-map applications driven by LLMs.
+## More work
 
-- **Now:** geospatial backend services, GeoAI pipelines and MCP servers at **Spatial Science Innovators**, and senior backend engineering at **Alborz Insurance**, where I have built geospatial risk assessment, claims mapping and fraud-pattern analysis since 2016.
-- **Focus:** Python (Django, FastAPI), PostgreSQL/PostGIS, LLM orchestration, plugin-based architectures, and clean APIs that stay maintainable as they grow.
-- **Community:** recognised as an [OSGeo Advocate](https://wiki.osgeo.org/wiki/OSGeo_Advocate#Araz_ShahKarami). I teach GIS, backend and AI topics in Persian and speak at Linux and open-source community events.
+- **Architecture:** [GeoChat Platform](https://github.com/arazshah/geochat-platform) is the plugin SDK and execution kernel; [S3Geo Web](https://github.com/arazshah/s3geo) is the separate web platform around the Python engine.
+- **Research and examples:** [Vienna accessibility](https://github.com/arazshah/smart-spatial-vienna-accessibility) · [Cairo vegetation change](https://github.com/arazshah/smart-spatial-cairo-vegetation-change) · [GIS and WebGIS experiments](https://github.com/arazshah/geo-playground)
+- **Open source:** I contributed Persian GIS terminology and UI translations to [GeoLibre, PR #1758](https://github.com/opengeos/GeoLibre/pull/1758). [OSGeo Advocate profile](https://wiki.osgeo.org/wiki/OSGeo_Advocate#Araz_ShahKarami)
+- **Teaching and talks:** [Slides](https://slides.araz.me/) · [GIS notes](https://github.com/arazshah/gis-notes) · [Data Science with Python (Persian)](https://github.com/arazshah/Data-science-with-python)
+- **Selected products:** [Mapathon](https://github.com/arazshah/mapathon-ai) is a Persian map assistant; [Vaqt.me](https://vaqt.me/) gives professionals a digital business card and an appointment-request link.
 
----
-
-### Featured work
-
-| Project | What it does | Stack |
-|---|---|---|
-| **[mapathon](https://github.com/arazshah/mapathon-ai)** · [mapathon.ir](https://mapathon.ir) | Persian geospatial AI assistant: ask a question in plain Persian and get places, routes and spatial answers drawn on a map. | FastAPI · Pydantic AI · Neshan routing · React + MapLibre |
-| **[geochat-platform](https://github.com/arazshah/geochat-platform)** | Plugin-based GeoAI kernel and Python SDK. A query is parsed, routed through a cascading router, planned as a DAG, executed by plugins and composed into a map-ready response. | Python · Pydantic · asyncio |
-| **[smart_spatial_system](https://github.com/arazshah/smart_spatial_system)** | The full GeoAI product on top of geochat: a question becomes a `QuerySpec`, is planned as a DAG and run by 36 spatial plugins over files or PostGIS, returning map layers, tables and PDF reports. | FastAPI · PostGIS · Shapely / Rasterio · React + Leaflet |
-| **[nvise](https://github.com/arazshah/nvise)** · [nvise.ir](https://nvise.ir) | Bot-first SaaS that turns conversational field notes, voice included, into structured, evidence-backed professional reports. First vertical: insurance loss adjusting. | Django · Celery · LLM extraction · Bale |
-| **[geo-araz](https://github.com/arazshah/geo-araz)** · [geo.araz.me](https://geo.araz.me) | Free Persian toolkit for everyday map work: coordinates, bounding boxes, distance and area, EPSG conversion, geocoding, routing, GeoJSON/WKT export. | FastAPI · Leaflet · Turf.js |
-| **[bookane](https://github.com/arazshah/bookane)** · [bookane.ir](https://bookane.ir) | Open-source Persian tech-education platform: searchable RTL tutorials, plus an AI studio that drafts new lessons for review before they are published. | FastAPI · SQLite FTS5 · OpenAI-compatible APIs |
-
-<details>
-<summary><b>More things I have built</b></summary>
-
-<br>
-
-| Project | What it does |
-|---|---|
-| [rsynx](https://github.com/arazshah/rsynx) · [rsynx.ir](https://rsynx.ir) | Live, end-to-end-encrypted terminal sharing between two people. No SSH, no public IP, no port forwarding. |
-| [callyou-webrtc](https://github.com/arazshah/callyou-webrtc) · [callyou.ir](https://callyou.ir) | Self-hosted two-person WebRTC video rooms with a real-time shared whiteboard. |
-| [vaqt.me](https://github.com/arazshah/vaqt.me) | A Persian marketplace for booking a few minutes of the right person's time. |
-| [diskly](https://github.com/arazshah/diskly) | Terminal-first disk analyzer and duplicate finder, with an optional AI cleanup advisor. |
-| [ArazAgent](https://github.com/arazshah/ArazAgent) | Personal capture assistant on Bale: voice and text notes become searchable tasks, notes and ideas. |
-| [Data-science-with-python](https://github.com/arazshah/Data-science-with-python) | A 12-session Persian data-science course with notebooks and exercises. |
-| [presentations](https://github.com/arazshah/presentations) | 100+ slide decks from talks and workshops on GIS, AI, backend development and FOSS. |
-
-</details>
-
----
-
-### Open source
-
-- **[GeoLibre](https://github.com/opengeos/GeoLibre):** refined the Persian translation and GIS terminology of the UI ([#1758](https://github.com/opengeos/GeoLibre/pull/1758), merged).
-- **OSGeo:** [OSGeo Advocate](https://wiki.osgeo.org/wiki/OSGeo_Advocate#Araz_ShahKarami) for open geospatial software in Iran.
-- **Teaching in Persian:** [bookane.ir](https://bookane.ir), [gis-notes](https://github.com/arazshah/gis-notes), and talks at Linux user groups and open-source events.
-
----
-
-### Toolbox
-
-- **Backend:** Python · Django / DRF · FastAPI · Celery · REST & GraphQL · WebSockets
-- **Geospatial:** PostGIS · GeoDjango · GDAL/OGR · QGIS · Shapely · GeoPandas · Leaflet · MapLibre · OGC standards & Sensor Web
-- **AI:** LLM orchestration · tool-using agents · Model Context Protocol · scikit-learn · Pandas / NumPy
-- **Data & ops:** PostgreSQL · Redis · MongoDB · Elasticsearch · RabbitMQ · MQTT · Docker · Linux
-
----
-
-### Experience
-
-| Years | Role | Organisation |
-|---|---|---|
-| 2025 – now | Geospatial Backend Developer | Spatial Science Innovators |
-| 2016 – now | Senior Software Engineer, Python backend & GIS | Alborz Insurance |
-| 2014 – 2016 | Python Engineer & Geospatial R&D (Sensor Web) | PTA GIS |
-| 2010 – 2012 | Junior Software Developer | Sadra Software |
-
-MSc GIS & Remote Sensing (2016) · BSc Computer Science (2010)
-
-Languages: Azerbaijani Turkish, Persian, English
-
----
-
-<div align="center">
-<sub>Always happy to talk about geospatial backends, GeoAI, or open-source GIS: <a href="mailto:mail@araz.me">mail@araz.me</a></sub>
-</div>
+For open-source GIS collaboration, research, or a talk: [mail@araz.me](mailto:mail@araz.me).
